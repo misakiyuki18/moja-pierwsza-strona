@@ -715,6 +715,32 @@ footer {
     }
 }
 
+@media (max-width: 1465px) {
+    main #uslugi #lista-uslug {
+
+        grid-template-columns: minmax(0, 1fr);
+        gap: 48px;
+        width: 100%;
+        max-width: 50%;
+
+        p {
+            max-width: 375px;
+        }
+    }
+
+    main #jak-to-dziala #lista-jak-to-dziala {
+
+        grid-template-columns: minmax(0, 1fr);
+        gap: 32px;
+        width: 100%;
+        max-width: 50%;
+
+        p {
+            max-width: 375px;
+        }
+    }
+}
+
 @media (max-width: 1104px) {
 
     header .nav {
@@ -811,6 +837,7 @@ footer {
 
         grid-template-columns: minmax(0, 1fr);
         gap: 32px;
+        max-width: 100%;
 
     }
 
@@ -818,6 +845,7 @@ footer {
 
         grid-template-columns: minmax(0, 1fr);
         gap: 32px;
+        max-width: 100%;
     }
 
     main #realizacje {
@@ -928,32 +956,6 @@ footer {
 
 
 
-}
-
-@media (max-width: 1465px) {
-    main #uslugi #lista-uslug {
-
-        grid-template-columns: minmax(0, 1fr);
-        gap: 48px;
-        width: 100%;
-        max-width: 50%;
-
-        p {
-            max-width: 375px;
-        }
-    }
-
-    main #jak-to-dziala #lista-jak-to-dziala {
-
-        grid-template-columns: minmax(0, 1fr);
-        gap: 32px;
-        width: 100%;
-        max-width: 50%;
-
-        p {
-            max-width: 375px;
-        }
-    }
 }
 
 .menu-toggle {
